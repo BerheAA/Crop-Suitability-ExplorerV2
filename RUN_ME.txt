@@ -1,0 +1,7 @@
+Run locally:
+  pip install -r requirements.txt
+  streamlit run app.py
+
+On Streamlit Cloud:
+  - set the repository root to contain app.py and requirements.txt
+  - keep the data folder in the repo (data/*.csv)
